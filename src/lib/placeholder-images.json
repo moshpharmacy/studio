@@ -1,3 +1,82 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-image",
+      "description": "A bright and clean image of a modern supermarket aisle.",
+      "imageUrl": "https://images.unsplash.com/photo-1604719312497-c6fc196f51ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzdXBlcm1hcmtldCUyMGFpc2xlfGVufDB8fHx8MTc2Mjg2NzMxMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "supermarket aisle"
+    },
+    {
+      "id": "paracetamol",
+      "description": "A packet of paracetamol tablets.",
+      "imageUrl": "https://images.unsplash.com/photo-1630094539356-db820e921e83?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtZWRpY2luZSUyMHBpbGxzfGVufDB8fHx8MTc2Mjg0OTkwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "medicine pills"
+    },
+    {
+      "id": "cough-syrup",
+      "description": "A bottle of cough syrup.",
+      "imageUrl": "https://images.unsplash.com/photo-1717250180367-fbd65bbea195?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzeXJ1cCUyMGJvdHRsZXxlbnwwfHx8fDE3NjI4ODY1MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "syrup bottle"
+    },
+    {
+      "id": "vitamin-c",
+      "description": "A bottle of Vitamin C supplements.",
+      "imageUrl": "https://images.unsplash.com/photo-1687200267771-7579b6af63bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx2aXRhbWlucyUyMGJvdHRsZXxlbnwwfHx8fDE3NjI4MTEzOTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vitamins bottle"
+    },
+    {
+      "id": "band-aids",
+      "description": "A box of adhesive bandages.",
+      "imageUrl": "https://images.unsplash.com/photo-1698376620976-6a1f258d844b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYW5kYWdlcyUyMGJveHxlbnwwfHx8fDE3NjI4ODY1MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bandages box"
+    },
+    {
+      "id": "cereal",
+      "description": "A box of breakfast cereal.",
+      "imageUrl": "https://images.unsplash.com/photo-1645040584148-902c6388e41e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjZXJlYWwlMjBib3h8ZW58MHx8fHwxNzYyODc4ODIxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cereal box"
+    },
+    {
+      "id": "milk",
+      "description": "A carton of fresh milk.",
+      "imageUrl": "https://images.unsplash.com/photo-1607292819104-c54624be6bc2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtaWxrJTIwY2FydG9ufGVufDB8fHx8MTc2Mjg3Njc0OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "milk carton"
+    },
+    {
+      "id": "bread",
+      "description": "A loaf of sliced bread.",
+      "imageUrl": "https://images.unsplash.com/photo-1534620808146-d33bb39128b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzbGljZWQlMjBicmVhZHxlbnwwfHx8fDE3NjI4NTAzMjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sliced bread"
+    },
+    {
+      "id": "rice",
+      "description": "A bag of white rice.",
+      "imageUrl": "https://images.unsplash.com/photo-1760706092664-30debe6d3730?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cmljZSUyMGJhZ3xlbnwwfHx8fDE3NjI3OTA4MjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rice bag"
+    },
+    {
+      "id": "spaghetti",
+      "description": "A pack of spaghetti pasta.",
+      "imageUrl": "https://images.unsplash.com/photo-1579584035092-053b2bd1cf12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzcGFnaGV0dGklMjBwYXN0YXxlbnwwfHx8fDE3NjI4MjA0MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spaghetti pasta"
+    },
+    {
+      "id": "olive-oil",
+      "description": "A bottle of extra virgin olive oil.",
+      "imageUrl": "https://images.unsplash.com/photo-1527756898251-203e9ce0d9c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxvbGl2ZSUyMG9pbHxlbnwwfHx8fDE3NjI3NjE5NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "olive oil"
+    },
+    {
+      "id": "lotion",
+      "description": "A bottle of body lotion.",
+      "imageUrl": "https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsb3Rpb24lMjBib3R0bGV8ZW58MHx8fHwxNzYyODUwMjkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lotion bottle"
+    },
+    {
+      "id": "diapers",
+      "description": "A pack of baby diapers.",
+      "imageUrl": "https://images.unsplash.com/photo-1584839404042-8bc21d240e91?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYWJ5JTIwZGlhcGVyc3xlbnwwfHx8fDE3NjI4NjcwNjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "baby diapers"
+    }
+  ]
 }
