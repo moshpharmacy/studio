@@ -19,7 +19,7 @@ import Link from "next/link";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 export function CartDrawer() {
-  const { cartItems, cartCount, cartTotal, updateQuantity, removeFromCart } = useCart();
+  const { cartItems, cartCount, cartTotal, updateQuantity, removeFromCart, itemCount } = useCart();
 
   const getImageUrl = (imageId: string) => {
     return PlaceHolderImages.find(img => img.id === imageId)?.imageUrl || "https://picsum.photos/seed/placeholder/100/100";
@@ -30,12 +30,12 @@ export function CartDrawer() {
       <SheetTrigger asChild>
         <Button variant="ghost" size="icon" className="relative">
           <ShoppingBag className="h-6 w-6" />
-          {cartCount > 0 && (
+          {itemCount > 0 && (
             <Badge
               variant="destructive"
               className="absolute -top-2 -right-2 h-6 w-6 rounded-full flex items-center justify-center text-xs"
             >
-              {cartCount}
+              {itemCount}
             </Badge>
           )}
           <span className="sr-only">Open Cart</span>

@@ -5,7 +5,7 @@ import { cn } from "@/lib/utils";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Mosh Market",
+  title: "Mosh Pharmacy & Supermarket",
   description: "Your friendly neighborhood pharmacy and supermarket.",
 };
 

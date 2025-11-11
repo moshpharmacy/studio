@@ -27,9 +27,12 @@ import { Checkbox } from "@/components/ui/checkbox";
 import Link from "next/link";
 
 const formSchema = z.object({
+  fullName: z.string().min(2, "Full name is too short"),
   email: z.string().email(),
   phone: z.string().min(10),
   password: z.string().min(8, "Password must be at least 8 characters"),
+  state: z.string().min(2, "State is required"),
+  lga: z.string().min(2, "Local Government Area is required"),
   residentialAddress: z.string().min(5, "Address is too short"),
   shippingAddress: z.string().optional(),
   sameAddress: z.boolean().default(false),
@@ -44,9 +47,12 @@ export default function RegisterPage() {
   const form = useForm<z.infer<typeof formSchema>>({
     resolver: zodResolver(formSchema),
     defaultValues: {
+      fullName: "",
       email: "",
       phone: "",
       password: "",
+      state: "",
+      lga: "",
       residentialAddress: "",
       shippingAddress: "",
       sameAddress: false,
@@ -71,6 +77,19 @@ export default function RegisterPage() {
       <Form {...form}>
         <form onSubmit={form.handleSubmit(onSubmit)}>
           <CardContent className="space-y-4">
+            <FormField
+              control={form.control}
+              name="fullName"
+              render={({ field }) => (
+                <FormItem>
+                  <FormLabel>Full Name</FormLabel>
+                  <FormControl>
+                    <Input placeholder="John Doe" {...field} />
+                  </FormControl>
+                  <FormMessage />
+                </FormItem>
+              )}
+            />
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <FormField
                 control={form.control}
@@ -112,6 +131,34 @@ export default function RegisterPage() {
                 </FormItem>
               )}
             />
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <FormField
+                    control={form.control}
+                    name="state"
+                    render={({ field }) => (
+                    <FormItem>
+                        <FormLabel>State</FormLabel>
+                        <FormControl>
+                        <Input placeholder="Lagos" {...field} />
+                        </FormControl>
+                        <FormMessage />
+                    </FormItem>
+                    )}
+                />
+                <FormField
+                    control={form.control}
+                    name="lga"
+                    render={({ field }) => (
+                    <FormItem>
+                        <FormLabel>Local Government Area</FormLabel>
+                        <FormControl>
+                        <Input placeholder="Ikeja" {...field} />
+                        </FormControl>
+                        <FormMessage />
+                    </FormItem>
+                    )}
+                />
+            </div>
             <FormField
               control={form.control}
               name="residentialAddress"

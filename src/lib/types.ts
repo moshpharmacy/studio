@@ -33,3 +33,15 @@ export type BankDetails = {
   accountName: string;
   accountNumber: string;
 };
+
+export type User = {
+  uid: string;
+  email: string | null;
+  fullName: string | null;
+  phone: string | null;
+  state: string | null;
+  lga: string | null;
+  residentialAddress: string | null;
+  shippingAddress: string | null;
+  isAdmin: boolean;
+};

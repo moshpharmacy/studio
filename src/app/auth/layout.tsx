@@ -17,7 +17,7 @@ export default function AuthLayout({
         <div className="mb-6 flex justify-center">
             <Link href="/" className="flex items-center space-x-2">
                 <Package2 className="h-8 w-8 text-primary" />
-                <span className="font-bold text-2xl font-headline">Mosh Market</span>
+                <span className="font-bold text-2xl font-headline">Mosh Pharmacy & Supermarket</span>
             </Link>
         </div>
         {children}
